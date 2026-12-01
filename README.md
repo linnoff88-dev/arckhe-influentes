@@ -1,45 +1,32 @@
-ï»¿# influentes ê¢â¬â Influenciadores virtuais e IA
+# influentes — Influenciadores virtuais e IA
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
+[![Crie um personagem](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-influentes/guia/)
 
-**[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
+## O que é
 
-[![Crie um personagem](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+O influentes é um guia de pesquisa sobre influenciadores virtuais e personagens feitos com IA. Serve para quem cria conteúdo e quer desenvolver uma identidade que o público reconheça e tenha motivo para acompanhar. Reúne doze referências, compara sinais de continuidade e perda de força e oferece uma ficha prática de personagem. É gratuito: basta ler, abrir as fontes e fazer o exercício.
 
-## O que êÂ©
+**[Abrir o guia](https://linnoff88-dev.github.io/arckhe-influentes/guia/)**
 
-O influentes êÂ© um guia de pesquisa sobre influenciadores virtuais e personagens feitos com IA. Serve para quem cria conteêÂºdo e quer desenvolver uma identidade que o pêÂºblico reconheêÂ§a e tenha motivo para acompanhar. ReêÂºne doze referêÂªncias, compara sinais de continuidade e perda de forêÂ§a e oferece uma ficha prêÂ¡tica de personagem. êâ° gratuito: basta ler, abrir as fontes e fazer o exercêÂ­cio.
+## O que você encontra
 
-**[Abrir o guia](https://linnoff88-dev.github.io/arckhe-/guia/)**
+- Sete casos originais e cinco adicionais: Lu do Magalu, Aitana López, Noonoouri, Nobody Sausage e Marisa Maiô.
+- O que envelheceu como estratégia, o que foi onda e o que mostra continuidade.
+- Retrato de atividade dos sete perfis, com datas, fontes e limitações.
+- Método de consistência e ficha para planejar seu personagem.
 
-## O que vocêÂª encontra
-
-- Sete casos originais e cinco adicionais: Lu do Magalu, Aitana LêÂ³pez, Noonoouri, Nobody Sausage e Marisa MaiêÂ´.
-- O que envelheceu como estratêÂ©gia, o que foi onda e o que mostra continuidade.
-- Retrato de atividade dos sete perfis, com datas, fontes e limitaêÂ§êÂµes.
-- MêÂ©todo de consistêÂªncia e ficha para planejar seu personagem.
-
-## ConteêÂºdo e procedêÂªncia
+## Conteúdo e procedência
 
 - [Guia completo em texto](docs/guia.md).
 - [Texto original fornecido](docs/texto-original.md).
-- [AnêÂ¡lise adicional fornecida](docs/analise-fornecida-2025-2026.md).
+- [Análise adicional fornecida](docs/analise-fornecida-2025-2026.md).
 
-RevisêÂ£o: **14/10/2026**. MêÂ©tricas de terceiros sêÂ£o snapshots aproximados, nêÂ£o auditoria direta nem painel ao vivo. Campanhas nêÂ£o provam crescimento de seguidores. InterpretaêÂ§êÂµes editoriais estêÂ£o identificadas. As ilustraêÂ§êÂµes do guia sêÂ£o conceituais e nêÂ£o representam os personagens pesquisados.
+Revisão: **14/10/2026**. Métricas de terceiros são snapshots aproximados, não auditoria direta nem painel ao vivo. Campanhas não provam crescimento de seguidores. Interpretações editoriais estão identificadas. As ilustrações do guia são conceituais e não representam os personagens pesquisados.
 
-## PublicaêÂ§êÂ£o
+## Publicação
 
-PêÂ¡gina estêÂ¡tica em `guia/`, com versêÂµes `en/` e `es/`. GitHub Pages publica pela aêÂ§êÂ£o `.github/workflows/pages.yml`. Sem instalaêÂ§êÂ£o para ler.
+Página estática em `guia/`, com versões `en/` e `es/`. GitHub Pages publica pela ação `.github/workflows/pages.yml`. Sem instalação para ler.
 
-VersêÂ£o **1.0.1** êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Versão **1.0.1** · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-influentes)

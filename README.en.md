@@ -2,13 +2,13 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Create a character](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Create a character](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-influentes/guia/en/)
 
 ## What it is
 
 influentes is a research guide to virtual influencers and AI-generated characters. It is for content creators who want to develop an identity that audiences recognize and have a reason to follow. It brings together twelve references, compares signs of continuity and declining momentum, and offers a practical character worksheet. It is free: just read, open the sources, and try the exercise.
 
-**[Open the guide](https://linnoff88-dev.github.io/arckhe-/guia/en/)**
+**[Open the guide](https://linnoff88-dev.github.io/arckhe-influentes/guia/en/)**
 
 ## What you will find
 
