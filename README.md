@@ -2,13 +2,13 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Crie um personagem](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-influentes/guia/)
+[![Crie um personagem](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-influentes/guia/index.html)
 
 ## O que é
 
 O influentes é um guia de pesquisa sobre influenciadores virtuais e personagens feitos com IA. Serve para quem cria conteúdo e quer desenvolver uma identidade que o público reconheça e tenha motivo para acompanhar. Reúne doze referências, compara sinais de continuidade e perda de força e oferece uma ficha prática de personagem. É gratuito: basta ler, abrir as fontes e fazer o exercício.
 
-**[Abrir o guia](https://linnoff88-dev.github.io/arckhe-influentes/guia/)**
+**[Abrir o guia](https://linnoff88-dev.github.io/arckhe-influentes/guia/index.html)**
 
 ## O que você encontra
 
@@ -29,4 +29,4 @@ Revisão: **14/10/2026**. Métricas de terceiros são snapshots aproximados, nã
 
 Página estática em `guia/`, com versões `en/` e `es/`. GitHub Pages publica pela ação `.github/workflows/pages.yml`. Sem instalação para ler.
 
-Versão **1.0.1** · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-influentes)
+Versão **1.0.1** · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-influentes/guia/index.html)
