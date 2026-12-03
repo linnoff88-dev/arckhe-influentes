@@ -29,4 +29,4 @@ Reviewed on **14/10/2026**. Third-party metrics are approximate snapshots, not a
 
 Static page in `guia/`, with `en/` and `es/` versions. GitHub Pages publishes through the `.github/workflows/pages.yml` action. No installation is needed to read it.
 
-Version **1.0.1** · [ARCKHÉ AI](https://ARCKHÉ AI)
+Version **1.0.1** · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

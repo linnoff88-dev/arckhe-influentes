@@ -29,4 +29,4 @@ Revisión: **14/10/2026**. Las métricas de terceros son instantáneas aproximad
 
 Página estática en `guia/`, con versiones `en/` y `es/`. GitHub Pages publica mediante la acción `.github/workflows/pages.yml`. No requiere instalación para leer.
 
-Versión **1.0.1** · [ARCKHÉ AI](https://ARCKHÉ AI)
+Versión **1.0.1** · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
