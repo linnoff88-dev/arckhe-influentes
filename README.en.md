@@ -2,7 +2,7 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Create a character](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-influentes/guia/en/)
+[![Create a character](https://linnoff88-dev.github.io/arckhe-influentes/guia/)](https://linnoff88-dev.github.io/arckhe-influentes/guia/en/)
 
 ## What it is
 
